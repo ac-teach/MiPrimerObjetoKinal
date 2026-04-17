@@ -10,6 +10,7 @@ public class Principal {
         //instancia del clase Perro: new
         Perro tommy = new Perro();
         Perro perro2 = new Perro();
+        Perro perro3 = new Perro();
         //tommy.nombre = "Patricius";
         System.out.println("Nombre: "+tommy.getNombre()+".");
         tommy.setNombre("Tommy");
@@ -21,6 +22,9 @@ public class Principal {
         
         perro2.setNombre("Chuleta");
         perro2.setColor("Negro con blanco");
+        
+        perro3.setNombre("Titan");
+        perro3.setColor("Negro");
         
 //        
 //        Gato gato1 = new Gato("Misifus", "Negro");
